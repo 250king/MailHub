@@ -1,0 +1,14 @@
+# 忽略依赖和日志
+node_modules
+npm-debug.log
+
+# 忽略编译输出目录
+dist
+
+# 忽略IDE和系统文件
+.vscode
+.idea
+.DS_Store
+
+# 忽略本地环境变量文件
+.env
